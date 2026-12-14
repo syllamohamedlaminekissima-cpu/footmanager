@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FootManager – Connexion</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="card">
+    <h1>Foot<span>Manager</span></h1>
+    <p class="subtitle">Gestion professionnelle de votre club</p>
+
+    <div class="tabs">
+      <button id="tab-login" class="tab active" type="button">Connexion</button>
+      <button id="tab-signup" class="tab" type="button">Créer mon club</button>
+    </div>
+
+    <div id="msg" class="msg" role="alert"></div>
+
+    <form id="form-login">
+      <label for="l-email">Email</label>
+      <input id="l-email" type="email" autocomplete="email" required>
+      <label for="l-pass">Mot de passe</label>
+      <input id="l-pass" type="password" autocomplete="current-password" required>
+      <button class="btn" type="submit">Se connecter</button>
+    </form>
+
+    <form id="form-signup" class="hidden">
+      <label for="s-name">Votre nom complet</label>
+      <input id="s-name" type="text" required>
+      <label for="s-club">Nom du club</label>
+      <input id="s-club" type="text" required>
+      <label for="s-city">Ville</label>
+      <input id="s-city" type="text">
+      <label for="s-email">Email</label>
+      <input id="s-email" type="email" autocomplete="email" required>
+      <label for="s-pass">Mot de passe (8 caractères min.)</label>
+      <input id="s-pass" type="password" autocomplete="new-password" minlength="8" required>
+      <button class="btn" type="submit">Créer mon compte président</button>
+    </form>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
